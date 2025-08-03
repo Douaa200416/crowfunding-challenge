@@ -1,0 +1,150 @@
+ body {
+      margin: 0;
+      font-family:Commissioner;
+      background-color: #f0f2f5;
+      color: #333;
+    }
+header {
+  background: url(images/image-hero-desktop.jpg) center/cover no-repeat;
+  height: 350px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; 
+  padding: 20px 40px; 
+  color: white;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+  
+    
+    
+
+    .top-card {
+      background: white;
+      padding: 30px;
+      max-width: 700px;
+      margin: -40px auto 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .top-card h2 {
+      margin-bottom: 10px;
+      color: #050F2A; 
+
+    }
+
+    .top-card p {
+      color: #777;
+    }
+
+    .top-card .actions {
+      margin-top: 20px;
+    }
+
+    .top-card .actions button {
+      background-color: #3cb4ac;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .stats {
+      background: white;
+      max-width: 700px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .stat-grid {
+      display: flex;
+      justify-content: space-around;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 20px;
+    }
+
+    .stat {
+      flex: 1;
+    }
+
+    .progress-bar {
+      background: #eee;
+      height: 10px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 20px;
+    }
+
+    .progress {
+      background: #3cb4ac;
+      width: 89%;
+      height: 100%;
+    }
+
+    .about, .reward {
+      background: white;
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 30px;
+      border-radius: 10px;
+      color: hsl(0, 0%, 48%);
+    }
+
+    .reward-box {
+      border: 1px solid #ddd;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+    }
+
+    .reward-box.out-of-stock {
+      opacity: 0.5;
+    }
+
+    .reward-box h4 {
+      margin-top: 0;
+    }
+
+    .reward-box .select {
+      margin-top: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .reward-box button {
+      background-color: #3cb4ac;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .reward-box.out-of-stock button {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
